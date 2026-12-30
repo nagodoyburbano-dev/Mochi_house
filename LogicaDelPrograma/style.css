@@ -241,6 +241,10 @@ Si quires cambiar el tamaño de los productos o el espacio entre ellos, puedes m
 
 footer {
     margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
 }
 
 .carrito-panel {
@@ -343,6 +347,8 @@ footer {
 }
 
 .btn-agregar {
+    flex-basis: 100%;
+    margin: 0 auto;
     border: none;
     border-radius: 999px;
     padding: 8px 12px;
@@ -350,6 +356,110 @@ footer {
     color: white;
     font-weight: 700;
     cursor: pointer;
+}
+
+.modal-caja {
+    width: min(440px, calc(100% - 28px));
+    max-height: 90vh;
+    padding: 0;
+    overflow: auto;
+    border: 1px solid rgba(155, 137, 213, 0.25);
+    border-radius: 16px;
+    color: #5e4d95;
+    box-shadow: 0 18px 50px rgba(48, 39, 78, 0.24);
+}
+
+.modal-caja::backdrop {
+    background: rgba(36, 31, 51, 0.48);
+    backdrop-filter: blur(3px);
+}
+
+.modal-caja form {
+    padding: 22px;
+}
+
+.modal-caja h2 {
+    margin: 0;
+    color: #6d57b2;
+    font-size: 1.35rem;
+}
+
+.modal-caja-ayuda {
+    margin: 6px 0 14px;
+}
+
+.contador-caja {
+    margin: 0 0 10px;
+    font-weight: 700;
+    color: #6d57b2;
+}
+
+.lista-sabores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    max-height: min(42vh, 320px);
+    overflow-y: auto;
+}
+
+.modal-sabor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-width: 0;
+    padding: 8px 10px;
+    border: 1px solid rgba(155, 137, 213, 0.22);
+    border-radius: 8px;
+    background: #faf8ff;
+}
+
+.modal-sabor span {
+    overflow-wrap: anywhere;
+    text-align: left;
+    font-weight: 700;
+}
+
+.modal-sabor input {
+    width: 54px;
+    flex: 0 0 54px;
+    padding: 5px;
+    border: 1px solid rgba(155, 137, 213, 0.35);
+    border-radius: 6px;
+    color: #5e4d95;
+    text-align: center;
+    font: inherit;
+}
+
+.acciones-modal-caja {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.acciones-modal-caja button {
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-cancelar-caja {
+    background: #f1ecfc;
+    color: #6d57b2;
+}
+
+.btn-confirmar-caja {
+    background: linear-gradient(135deg, #9b89d5, #89cff0);
+    color: #fff;
+}
+
+.btn-confirmar-caja:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
 }
 
 footer button {
@@ -384,6 +494,66 @@ footer button:disabled {
 .logo-whatsapp {
     width: 22px;
     fill: white;
+}
+
+.enlaces-redes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.enlace-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 120px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.enlace-red:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+}
+
+.enlace-red:focus-visible {
+    outline: 3px solid #6d57b2;
+    outline-offset: 3px;
+}
+
+.enlace-tiktok {
+    background: #111;
+}
+
+.enlace-instagram {
+    background: linear-gradient(110deg, #833ab4, #e1306c, #f77737);
+}
+
+.logo-red {
+    width: 20px;
+    height: 20px;
+    flex: 0 0 20px;
+}
+
+.logo-tiktok {
+    fill: currentColor;
+}
+
+.logo-instagram {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.punto-instagram {
+    fill: currentColor;
+    stroke: none;
 }
 
 @media (max-width: 768px) {
