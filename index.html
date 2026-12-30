@@ -24,16 +24,16 @@
     <section> 
         <h2>CATÁLOGO DE SABORES DE MOCHIS</h2>
         <div class="grid-productos">
-            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiOreo.png" alt="Mochi de Oreo"></div><h3>Oreo</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiFresa.png" alt="Mochi de Fresa"></div><h3>Fresa</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiNutella.png" alt="Mochi de Avellana"></div><h3>Avellana</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiCoco.png" alt="Mochi de Coco"></div><h3>Coco</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiOreo.jpeg" alt="Mochi de Oreo"></div><h3>Oreo</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiFresa.jpeg" alt="Mochi de Fresa"></div><h3>Fresa</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiAvellana.jpeg" alt="Mochi de Avellana"></div><h3>Avellana</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiCoco.jpeg" alt="Mochi de Coco"></div><h3>Coco</h3><p class="precio">$1.50 USD</p></div>
             <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiManjar.png" alt="Mochi de Manjar"></div><h3>Manjar</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"></div><h3>Mora</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiArandanos.png" alt="Mochi de Arándano"></div><h3>Arándano</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"></div><h3>Mango</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiMora.jpeg" alt="Mochi de Mora"></div><h3>Mora</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiArandanos.jpeg" alt="Mochi de Arándano"></div><h3>Arándano</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiMango.jpeg" alt="Mochi de Mango"></div><h3>Mango</h3><p class="precio">$1.50 USD</p></div>
             <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiLimon.png" alt="Mochi de Limón"></div><h3>Limón</h3><p class="precio">$1.50 USD</p></div>
-            <div class="producto"><div class="imagen-producto"></div><h3>Maracuyá</h3><p class="precio">$1.50 USD</p></div>
+            <div class="producto"><div class="imagen-producto"><img src="Imagenes/Logo/Pruductos/MochiMaracuya.jpeg" alt="Mochi de Maracuyá"></div><h3>Maracuyá</h3><p class="precio">$1.50 USD</p></div>
         </div>
     </section>
 
@@ -64,6 +64,19 @@
 
     </main>
 
+    <dialog id="modal-caja" class="modal-caja" aria-labelledby="modal-caja-titulo">
+        <form method="dialog" id="formulario-caja">
+            <h2 id="modal-caja-titulo">Elige los 6 sabores</h2>
+            <p class="modal-caja-ayuda">Selecciona cuántos mochis quieres de cada sabor.</p>
+            <p id="contador-caja" class="contador-caja" aria-live="polite">0 de 6 seleccionados</p>
+            <div id="lista-sabores" class="lista-sabores"></div>
+            <div class="acciones-modal-caja">
+                <button type="button" id="cancelar-caja" class="btn-cancelar-caja">Cancelar</button>
+                <button type="submit" id="confirmar-caja" class="btn-confirmar-caja" disabled>Agregar caja</button>
+            </div>
+        </form>
+    </dialog>
+
     <section class="carrito-panel" aria-live="polite">
         <div class="carrito-header">
             <h3>Tu pedido</h3>
@@ -80,6 +93,22 @@
             </svg>
             SOLICITAR PEDIDO
         </button>
+        <nav class="enlaces-redes" aria-label="Redes sociales">
+            <a class="enlace-red enlace-tiktok" href="https://www.tiktok.com/@mochis.wen.esmera" target="_blank" rel="noopener noreferrer" aria-label="TikTok del vendedor">
+                <svg class="logo-red logo-tiktok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19.6 7.2a6.8 6.8 0 0 1-4.1-1.4v8.1a5.7 5.7 0 1 1-5.7-5.7c.4 0 .8 0 1.2.1v3.2a2.6 2.6 0 1 0 1.5 2.4V2.5h3.1a6.8 6.8 0 0 0 4 4.1v.6Z"/>
+                </svg>
+                TikTok
+            </a>
+            <a class="enlace-red enlace-instagram" href="https://www.instagram.com/mochis_wen" target="_blank" rel="noopener noreferrer" aria-label="Instagram del vendedor">
+                <svg class="logo-red logo-instagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle class="punto-instagram" cx="17.5" cy="6.8" r="1"/>
+                </svg>
+                Instagram
+            </a>
+        </nav>
     </footer>
 
     <script src="LogicaDelPrograma/scripts/catalogo.js"></script>
